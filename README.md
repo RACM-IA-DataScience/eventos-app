@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Gestión de Eventos: CRM, Calendario & Cotizaciones" width="100%" />
+</p>
+
 # 📅 Sistema Integral de Gestión de Eventos y Cotizaciones (`eventos-app`)
 
 **Autor:** Roberto Alejandro Chagra Martínez  
